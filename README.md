@@ -4,4 +4,6 @@
 
 Inria, École normale supérieure, CNRS, PSL Research University
 
+**[Project page](https://zeeshank95.github.io/flowmentor/)**
+
 ## Code coming soon
