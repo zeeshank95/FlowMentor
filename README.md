@@ -1,0 +1,7 @@
+# FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation
+
+[Zeeshan Khan](https://zeeshank95.github.io), [Xin Yu](https://www.linkedin.com/in/xin-yu-6371a627/), [Shizhe Chen](https://cshizhe.github.io/), [Cordelia Schmid](https://cordeliaschmid.github.io/)
+
+Inria, École normale supérieure, CNRS, PSL Research University
+
+## Code coming soon
