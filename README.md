@@ -4,6 +4,6 @@
 
 Inria, École normale supérieure, CNRS, PSL Research University
 
-**[Project page](https://zeeshank95.github.io/flowmentor/)**
+**[Paper (arXiv)](https://arxiv.org/abs/2612.48368)** · **[Project page](https://zeeshank95.github.io/flowmentor/)**
 
 ## Code coming soon
